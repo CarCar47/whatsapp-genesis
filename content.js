@@ -113,6 +113,10 @@ const CONTENT = {
           + "and get both for $940.00 (save $165.00).\n\n"
           + "Tap below for payment options or to enroll."
       },
+      audios: [
+        { label: { es: "🎧 Escuchar Audio del Programa", en: "🎧 Listen to Program Audio" },
+          src:   { es: "assets/audio/hha-es.mp3",        en: "assets/audio/hha-english.mp3" } }
+      ],
       options: ["payment", "enroll"]
     },
     prog_phlebotomy: {

@@ -96,7 +96,7 @@
     (node.audios || []).forEach(function (aud) {
       if (!aud || !aud.src) { console.error("Audio missing src:", aud); return; }
       const btn = makeButton(L(aud.label), "qr-btn audio-btn", function () {
-        openAudio(aud.src);
+        openAudio(L(aud.src));   // src may be a plain string or a { es, en } object
       });
       qrEl.appendChild(btn);
     });
