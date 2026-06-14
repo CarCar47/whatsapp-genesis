@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#075E54" />
+  <title>Genesis Vocational Institute — Información</title>
+  <meta name="description" content="Conoce los programas, precios, horarios, ubicación y cómo inscribirte en Genesis Vocational Institute." />
+
+  <!-- Link preview (WhatsApp / Facebook / iMessage use these) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Genesis Vocational Institute" />
+  <meta property="og:url" content="https://whatsapp-genesis.vercel.app/" />
+  <meta property="og:title" content="Genesis Vocational Institute — Toca para más información" />
+  <meta property="og:description" content="Programas, precios, horarios, ubicación e inscripción. Toca para ver todo." />
+  <meta property="og:image" content="https://whatsapp-genesis.vercel.app/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Genesis Vocational Institute — Toca para más información" />
+  <meta name="twitter:description" content="Programas, precios, horarios, ubicación e inscripción." />
+  <meta name="twitter:image" content="https://whatsapp-genesis.vercel.app/assets/og-image.png" />
+
+  <link rel="icon" type="image/png" href="assets/genesis-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone">
+
+    <!-- Header (school name + tagline) -->
+    <header class="chat-header">
+      <div class="avatar" id="avatar"><img src="assets/genesis-icon.png" alt="Genesis Vocational Institute" /></div>
+      <div class="header-text">
+        <div class="header-name" id="schoolName">School Assistant</div>
+        <div class="header-status"><span class="dot"></span> <span id="headerStatus"></span></div>
+      </div>
+      <button class="lang-toggle" id="langToggle" type="button">English</button>
+    </header>
+
+    <!-- Chat transcript -->
+    <main class="chat" id="chat" aria-live="polite"></main>
+
+    <!-- Quick-reply buttons (the menu) -->
+    <nav class="quick-replies" id="quickReplies"></nav>
+
+    <!-- Persistent navigation row -->
+    <div class="nav-row" id="navRow"></div>
+
+    <!-- Always-visible contact bar -->
+    <footer class="contact-bar" id="contactBar"></footer>
+
+  </div>
+
+  <!-- Content first (the data), then the engine -->
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

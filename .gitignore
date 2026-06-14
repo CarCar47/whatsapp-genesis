@@ -1,0 +1,9 @@
+# Raw catalog extraction dumps (intermediate; GENESIS_DATA.md is the curated source of truth)
+genesis_catalog_extracted.txt
+genesis_tables_extracted.txt
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+desktop.ini
+*.tmp
