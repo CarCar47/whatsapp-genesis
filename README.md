@@ -34,7 +34,7 @@ and funnels them to **call or email** the school. Built to turn social-media tra
 
 | Program | Clock Hours | Total Cost |
 |---|---|---|
-| Home Health Aide | 75 | $395 |
+| Home Health Aide | 75 | $570 |
 | Phlebotomy Technician | 165 | $650 |
 | Nursing Assistant | 120 | $790 |
 | Electrocardiograph (EKG) Technician | 165 | $650 |
@@ -42,7 +42,7 @@ and funnels them to **call or email** the school. Built to turn social-media tra
 | Medical Assistant | 936 | $4,626 |
 | Medical Billing & Coding | 1,000 | $4,260 |
 
-Special: HHA + Nursing Assistant in the same calendar year = **$940** (save $165).
+Special: HHA + Nursing Assistant in the same calendar year = **$1,090** (save $270).
 
 ---
 

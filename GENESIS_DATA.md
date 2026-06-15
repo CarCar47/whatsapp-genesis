@@ -1,11 +1,16 @@
 # Genesis Vocational Institute (GVI) — Verified Catalog Data (Source of Truth)
 
-> **Source:** `Genesis Catalog 2026-2027 CRC.docx`
+> **Source:** `catalog 2026 ACCSC COMPLETE 26-27.docx`
 > (`c:\Users\c_clo\OneDrive\COR4edu Shared\Genesis\Handbooks\`).
-> Title page: **Volume XVIII**, **License # 3805**, **Effective date: March 26th, 2026**.
-> Extracted verbatim via Word COM on 06/14/2026 (paragraph + table extraction).
+> Title page: **Volume XVIII**, **License # 3805**, **Effective date: May 29th, 2026**.
+> Extracted verbatim via python-docx on 06/15/2026 (paragraph + table extraction).
 > Every value below was read directly from that document. Do **not** change a value
 > here without re-reading the catalog.
+>
+> **Note (06/15/2026):** This supersedes the prior `Genesis Catalog 2026-2027 CRC.docx`
+> extract. Two changes vs. that version: (1) **HHA price increased** (see §3); (2) the
+> **accreditor is now named — ACCSC** (see §1). All other program prices and all program
+> start/end dates are unchanged.
 
 ---
 
@@ -23,7 +28,7 @@
 | Owners/Officers | Adriana Francese (President), Samanta Ferrini (Vice President), Leandro Ferrini (Secretary) |
 | Founded | October 2007 |
 | Title IV / Financial Aid | **Does not participate in federal Title IV.** Offers payment plans, private loans, employer reimbursement; accepted by Vocational Rehabilitation and Centro Campesino Farmworkers Center Inc. for qualifying students. |
-| Accreditation | Catalog states (p. re: transfer of credit) "Genesis is an accredited institution." Accrediting body not named in the sections read — **VERIFY the accreditor name with the client before publishing any accreditation claim.** |
+| Accreditation | **Accredited by the Accrediting Commission of Career Schools and Colleges (ACCSC)** — 2101 Wilson Blvd, Suite 302, Arlington, VA 22201 · (703) 247-4212 · www.accsc.org. (Named in the new ACCSC catalog's Student Complaint Procedure.) Per client (06/15/2026): accreditation **renewed in 2026 for a 5-year term**. Now published in the app. |
 
 > **No WhatsApp number exists.** Per client (06/14/2026): the app funnels social-media
 > traffic to **Call** or **Email** the school. Do **not** add a WhatsApp button.
@@ -41,7 +46,7 @@
 
 | # | Program | Clock Hours | Total Program Cost |
 |---|---------|-------------|--------------------|
-| 1 | Home Health Aide | 75 | $395.00 |
+| 1 | Home Health Aide | 75 | $570.00 |
 | 2 | Phlebotomy Technician | 165 | $650.00 |
 | 3 | Nursing Assistant | 120 | $790.00 |
 | 4 | Electrocardiograph (EKG) Technician | 165 | $650.00 |
@@ -51,7 +56,8 @@
 
 ### Cost breakdowns (from each program's own cost line — authoritative; all sums verified)
 
-- **Home Health Aide** — Tuition $285.00 · Registration $100.00 · Books/Materials & Kit $10.00 · **Total $395.00** ✓ sums
+- **Home Health Aide** — Tuition $460.00 · Registration $100.00 · Books/Materials & Kit $10.00 · **Total $570.00** ✓ sums
+  - ⚠️ **Catalog typo:** the new ACCSC catalog prints tuition as **$360.00** (paras 811/813), which makes the line items sum to $470 — but the printed **Total Program Cost is $570.00**. Per client (06/15/2026) the tuition is **$460.00** (so $460 + $100 + $10 = $570 ✓). Use $460 / $570.
 - **Phlebotomy Technician** — Tuition $515.00 · Registration $100.00 · Books/Materials & Kit $35.00 · **Total $650.00** ✓ sums
   - Other fees NOT included (optional): Medca National Certification $149.00 · NHA National Certification $129.00
 - **Nursing Assistant** — Tuition $560.00 · Registration $100.00 · Books/Materials & Kit $130.00 · **Total $790.00** ✓ sums
@@ -66,8 +72,9 @@
   - Other fees NOT included (optional): Medca $149.00 · NHA $129.00
 
 > **Combo special (verbatim):** Students who enroll in **both Home Health Aide and Nursing
-> Assistant within the same calendar year** receive both for **$940.00** — a $165.00 discount
-> off the regular separate price.
+> Assistant within the same calendar year** receive both for **$1,090.00** — a $270.00 discount
+> off the regular separate price. ✓ sums: HHA $570 + NA $790 = $1,360 − $1,090 = $270.
+> (Client updated the catalog 06/15/2026 from the prior $940/$165 so it reconciles with the new HHA price.)
 
 > Note (verbatim): "The total cost does not include licensing or any other regulating agency fees."
 
@@ -101,6 +108,11 @@ Spring Break (03/30/26–04/03/26) · Summer Recess (07/28/25–08/01/25 — *no
 
 ## 6. Program Start & End Dates (verbatim, from catalog tables)
 
+> These are the **full verbatim cohort lists from the catalog** (incl. past dates). The app
+> (`content.js` `schedule` node) intentionally shows **only current/future starts** — as of
+> 06/15/2026 that means **July 2026 onward**; pre-July-2026 starts were trimmed from the app
+> display so prospects don't see passed cohorts. Keep this section complete as the source record.
+
 **Home Health Aide** (Start → End):
 05/18/26→06/10/26 · 06/15/26→07/08/26 · 07/13/26→08/12/26 · 08/17/26→09/09/26 · 09/14/26→10/07/26 · 10/12/26→11/04/26 · 11/09/26→12/02/26 · 12/07/26→01/13/27 · 01/18/27→02/10/27 · 02/15/27→03/10/27 · 03/15/27→04/14/27 · 04/19/27→05/12/27 · 05/17/27→06/09/27 · 06/14/27→07/07/27
 
@@ -131,12 +143,18 @@ floor** of the building (not the first floor — towing enforced).
 ---
 
 ## 8. Open Items / To Confirm With Client
-1. **Accreditation** — catalog says GVI "is an accredited institution" but the accrediting agency
-   name was not in the sections read. Confirm the exact accreditor before publishing any
-   accreditation claim. (License # 3805 is stated; the Florida Commission for Independent
-   Education licensing language was not located in the read sections — verify.)
-2. **Summer Recess date** prints `07/28/25–08/01/25` (2025) inside a 2026–2027 catalog — likely a
+1. ~~**Accreditation** — accreditor name not yet known.~~ **RESOLVED 06/15/2026:** the new ACCSC
+   catalog names the accreditor — **Accrediting Commission of Career Schools and Colleges (ACCSC)**,
+   Arlington VA. Client confirmed accreditation **renewed in 2026 for 5 years**. Now published in
+   the app (`accreditation` node). (License # 3805 still stated; Florida CIE licensing language not
+   re-checked.)
+2. **HHA tuition typo** — new catalog prints tuition **$360** but Total **$570** (line items don't
+   sum). Client confirmed tuition is **$460** (06/15/2026). The catalog file itself should be
+   corrected by GVI; app/extract already use $460/$570.
+3. ~~**HHA+NA combo discount**~~ **RESOLVED 06/15/2026** — client updated the catalog: combo is now
+   **$1,090 / save $270** ($570 + $790 = $1,360 − $1,090 = $270 ✓). Updated in app + extract.
+4. **Summer Recess date** prints `07/28/25–08/01/25` (2025) inside a 2026–2027 catalog — likely a
    typo; confirm intended year.
-3. **Logo files** — client to provide Genesis logo/icon images (placeholder used until then).
-4. **Morning vs. Evening class offerings** — catalog gives general School Hours (9 AM–9 PM
+5. **Logo files** — client to provide Genesis logo/icon images (placeholder used until then).
+6. **Morning vs. Evening class offerings** — catalog gives general School Hours (9 AM–9 PM
    M–F, Sat 9–2:30) but no per-program AM/PM assignment; confirm if needed for the app.

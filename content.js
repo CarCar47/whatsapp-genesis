@@ -79,7 +79,7 @@ const CONTENT = {
     main: {
       label: { es: "🏠 Menú Principal", en: "🏠 Main Menu" },
       text:  { es: "¿Qué te gustaría saber?", en: "What would you like to know about?" },
-      options: ["programs", "schedule", "location", "hours", "enroll"]
+      options: ["programs", "schedule", "location", "hours", "accreditation", "enroll"]
     },
 
     // ===== PROGRAMS ===========================================================
@@ -99,18 +99,18 @@ const CONTENT = {
         es: "🏠 Asistente de Salud en el Hogar (HHA)\n\n"
           + "• Credencial: Diploma\n• Total de horas: 75\n\n"
           + "💲 Desglose de costos:\n"
-          + "• Colegiatura: $285.00\n• Cuota de inscripción: $100.00\n"
-          + "• Libros, materiales y kit: $10.00\n• Costo total del programa: $395.00\n\n"
+          + "• Colegiatura: $460.00\n• Cuota de inscripción: $100.00\n"
+          + "• Libros, materiales y kit: $10.00\n• Costo total del programa: $570.00\n\n"
           + "💡 Especial: si te inscribes en HHA y Asistente de Enfermería (Nursing Assistant) "
-          + "en el mismo año, obtienes ambos por $940.00 (ahorras $165.00).\n\n"
+          + "en el mismo año, obtienes ambos por $1,090.00 (ahorras $270.00).\n\n"
           + "Toca abajo para ver opciones de pago o para inscribirte.",
         en: "🏠 Home Health Aide (HHA)\n\n"
           + "• Credential: Diploma\n• Total program hours: 75\n\n"
           + "💲 Cost breakdown:\n"
-          + "• Tuition: $285.00\n• Registration fee: $100.00\n"
-          + "• Books, materials & kit: $10.00\n• Total program cost: $395.00\n\n"
+          + "• Tuition: $460.00\n• Registration fee: $100.00\n"
+          + "• Books, materials & kit: $10.00\n• Total program cost: $570.00\n\n"
           + "💡 Special: enroll in both HHA and Nursing Assistant in the same calendar year "
-          + "and get both for $940.00 (save $165.00).\n\n"
+          + "and get both for $1,090.00 (save $270.00).\n\n"
           + "Tap below for payment options or to enroll."
       },
       audios: [
@@ -152,7 +152,7 @@ const CONTENT = {
           + "Cuotas opcionales no incluidas (examen de competencia):\n"
           + "• Escrito: $35.00\n• Habilidades clínicas: $120.00\n"
           + "• Verificación FBI: varía según el proveedor\n\n"
-          + "💡 Especial: HHA + Asistente de Enfermería en el mismo año por $940.00 (ahorras $165.00).\n\n"
+          + "💡 Especial: HHA + Asistente de Enfermería en el mismo año por $1,090.00 (ahorras $270.00).\n\n"
           + "Toca abajo para ver opciones de pago o para inscribirte.",
         en: "🩺 Nursing Assistant\n\n"
           + "• Credential: Diploma\n• Total program hours: 120 (includes 40 externship hours)\n\n"
@@ -162,7 +162,7 @@ const CONTENT = {
           + "Optional fees not included (competency exam):\n"
           + "• Written: $35.00\n• Clinical skills: $120.00\n"
           + "• FBI screening: varies by vendor\n\n"
-          + "💡 Special: HHA + Nursing Assistant in the same calendar year for $940.00 (save $165.00).\n\n"
+          + "💡 Special: HHA + Nursing Assistant in the same calendar year for $1,090.00 (save $270.00).\n\n"
           + "Tap below for payment options or to enroll."
       },
       options: ["payment", "enroll"]
@@ -319,24 +319,24 @@ const CONTENT = {
           + "Cada programa tiene fechas de inicio programadas. Estas son las fechas de "
           + "INICIO; pregúntanos la fecha de finalización exacta de tu programa.\n\n"
           + "🏠 Asistente de Salud en el Hogar (HHA):\n"
-          + "2026: 18 de mayo · 15 de junio · 13 de julio · 17 de agosto · 14 de septiembre · "
+          + "2026: 13 de julio · 17 de agosto · 14 de septiembre · "
           + "12 de octubre · 9 de noviembre · 7 de diciembre\n"
           + "2027: 18 de enero · 15 de febrero · 15 de marzo · 19 de abril · 17 de mayo · 14 de junio\n\n"
           + "🩺 Asistente de Enfermería (Nursing Assistant):\n"
-          + "2026: 4 de mayo · 14 de mayo · 2 de julio · 6 de julio · 21 de septiembre · "
+          + "2026: 2 de julio · 6 de julio · 21 de septiembre · "
           + "1 de octubre · 30 de noviembre\n"
           + "2027: 7 de enero · 22 de febrero · 8 de abril · 10 de mayo\n\n"
           + "🩸 Técnico de Flebotomía:\n"
-          + "2026: 14 de mayo · 23 de julio · 8 de octubre\n"
+          + "2026: 23 de julio · 8 de octubre\n"
           + "2027: 7 de enero · 18 de marzo · 3 de junio\n\n"
           + "❤️ Técnico de Electrocardiografía (EKG):\n"
-          + "2026: 12 de mayo · 21 de julio · 6 de octubre\n"
+          + "2026: 21 de julio · 6 de octubre\n"
           + "2027: 5 de enero · 16 de marzo · 1 de junio\n\n"
           + "🩺 Técnico de Atención al Paciente (PCT):\n"
-          + "2026: 12 de mayo · 21 de julio · 6 de octubre\n"
+          + "2026: 21 de julio · 6 de octubre\n"
           + "2027: 5 de enero\n\n"
           + "🩺 Asistente Médico (Medical Assistant):\n"
-          + "2026: 12 de mayo · 21 de julio · 6 de octubre\n"
+          + "2026: 21 de julio · 6 de octubre\n"
           + "2027: 5 de enero · 16 de marzo · 1 de junio\n\n"
           + "💻 Facturación y Codificación Médica:\n"
           + "2026: 6 de julio\n\n"
@@ -345,23 +345,23 @@ const CONTENT = {
           + "Each program has scheduled start dates. These are the START dates; ask us for "
           + "the exact end date of your program.\n\n"
           + "🏠 Home Health Aide (HHA):\n"
-          + "2026: May 18 · June 15 · July 13 · August 17 · September 14 · October 12 · "
+          + "2026: July 13 · August 17 · September 14 · October 12 · "
           + "November 9 · December 7\n"
           + "2027: January 18 · February 15 · March 15 · April 19 · May 17 · June 14\n\n"
           + "🩺 Nursing Assistant:\n"
-          + "2026: May 4 · May 14 · July 2 · July 6 · September 21 · October 1 · November 30\n"
+          + "2026: July 2 · July 6 · September 21 · October 1 · November 30\n"
           + "2027: January 7 · February 22 · April 8 · May 10\n\n"
           + "🩸 Phlebotomy Technician:\n"
-          + "2026: May 14 · July 23 · October 8\n"
+          + "2026: July 23 · October 8\n"
           + "2027: January 7 · March 18 · June 3\n\n"
           + "❤️ Electrocardiograph (EKG) Technician:\n"
-          + "2026: May 12 · July 21 · October 6\n"
+          + "2026: July 21 · October 6\n"
           + "2027: January 5 · March 16 · June 1\n\n"
           + "🩺 Patient Care Technician (PCT):\n"
-          + "2026: May 12 · July 21 · October 6\n"
+          + "2026: July 21 · October 6\n"
           + "2027: January 5\n\n"
           + "🩺 Medical Assistant:\n"
-          + "2026: May 12 · July 21 · October 6\n"
+          + "2026: July 21 · October 6\n"
           + "2027: January 5 · March 16 · June 1\n\n"
           + "💻 Medical Billing & Coding:\n"
           + "2026: July 6\n\n"
@@ -428,6 +428,30 @@ const CONTENT = {
           + "• Saturday: 9:00 AM – 2:30 PM"
       },
       options: ["location", "enroll"]
+    },
+
+    // ===== ACCREDITATION ======================================================
+    accreditation: {
+      label: { es: "🎓 Acreditación", en: "🎓 Accreditation" },
+      text: {
+        es: "🎓 Acreditación\n\n"
+          + "Genesis Vocational Institute está acreditado por la Accrediting Commission of "
+          + "Career Schools and Colleges (ACCSC), una agencia de acreditación reconocida "
+          + "a nivel nacional.\n\n"
+          + "La escuela renovó su acreditación en 2026 por un período de 5 años.\n\n"
+          + "ACCSC\n"
+          + "2101 Wilson Blvd, Suite 302, Arlington, VA 22201\n"
+          + "(703) 247-4212 · www.accsc.org",
+        en: "🎓 Accreditation\n\n"
+          + "Genesis Vocational Institute is accredited by the Accrediting Commission of "
+          + "Career Schools and Colleges (ACCSC), a nationally recognized accrediting "
+          + "agency.\n\n"
+          + "The school renewed its accreditation in 2026 for a 5-year term.\n\n"
+          + "ACCSC\n"
+          + "2101 Wilson Blvd, Suite 302, Arlington, VA 22201\n"
+          + "(703) 247-4212 · www.accsc.org"
+      },
+      options: ["enroll", "main"]
     },
 
     // ===== ENROLL / CONTACT / TOUR ============================================
