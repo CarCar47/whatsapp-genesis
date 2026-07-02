@@ -115,7 +115,7 @@ const CONTENT = {
       },
       audios: [
         { label: { es: "🎧 Escuchar Audio del Programa", en: "🎧 Listen to Program Audio" },
-          src:   { es: "assets/audio/hha-es.mp3",        en: "assets/audio/hha-english.mp3" } }
+          src:   { es: "assets/audio/hha-es.mp3",        en: "assets/audio/hha-eng.mp3" } }
       ],
       options: ["payment", "enroll"]
     },
@@ -139,6 +139,10 @@ const CONTENT = {
           + "• Medca: $149.00\n• NHA: $129.00\n\n"
           + "Tap below for payment options or to enroll."
       },
+      audios: [
+        { label: { es: "🎧 Escuchar Audio del Programa", en: "🎧 Listen to Program Audio" },
+          src:   { es: "assets/audio/phlebotomy-es.mp3", en: "assets/audio/phlebotomy-eng.mp3" } }
+      ],
       options: ["payment", "enroll"]
     },
     prog_na: {
@@ -165,6 +169,10 @@ const CONTENT = {
           + "💡 Special: HHA + Nursing Assistant in the same calendar year for $1,090.00 (save $270.00).\n\n"
           + "Tap below for payment options or to enroll."
       },
+      audios: [
+        { label: { es: "🎧 Escuchar Audio del Programa", en: "🎧 Listen to Program Audio" },
+          src:   { es: "assets/audio/na-es.mp3",         en: "assets/audio/na-eng.mp3" } }
+      ],
       options: ["payment", "enroll"]
     },
     prog_ekg: {
@@ -187,6 +195,10 @@ const CONTENT = {
           + "• Medca: $149.00\n• NHA: $129.00\n\n"
           + "Tap below for payment options or to enroll."
       },
+      audios: [
+        { label: { es: "🎧 Escuchar Audio del Programa", en: "🎧 Listen to Program Audio" },
+          src:   { es: "assets/audio/ekg-es.mp3",        en: "assets/audio/ekg-eng.mp3" } }
+      ],
       options: ["payment", "enroll"]
     },
     prog_pct: {
@@ -211,6 +223,10 @@ const CONTENT = {
           + "• Nursing Assistant competency exam: $155.00 (written + clinical) or $35.00 (written only)\n\n"
           + "Tap below for payment options or to enroll."
       },
+      audios: [
+        { label: { es: "🎧 Escuchar Audio del Programa", en: "🎧 Listen to Program Audio" },
+          src:   { es: "assets/audio/pct-es.mp3",        en: "assets/audio/pct-eng.mp3" } }
+      ],
       options: ["payment", "enroll"]
     },
     prog_ma: {
@@ -233,6 +249,10 @@ const CONTENT = {
           + "• Medca: $149.00\n• NHA: $165.00\n\n"
           + "Tap below for payment options or to enroll."
       },
+      audios: [
+        { label: { es: "🎧 Escuchar Audio del Programa", en: "🎧 Listen to Program Audio" },
+          src:   { es: "assets/audio/ma-es.mp3",         en: "assets/audio/ma-eng.mp3" } }
+      ],
       options: ["payment", "enroll"]
     },
     prog_mbc: {
@@ -255,6 +275,10 @@ const CONTENT = {
           + "• Medca: $149.00\n• NHA: $129.00\n\n"
           + "Tap below for payment options or to enroll."
       },
+      audios: [
+        { label: { es: "🎧 Escuchar Audio del Programa", en: "🎧 Listen to Program Audio" },
+          src:   { es: "assets/audio/mbc-es.mp3",        en: "assets/audio/mbc-eng.mp3" } }
+      ],
       options: ["payment", "enroll"]
     },
 
